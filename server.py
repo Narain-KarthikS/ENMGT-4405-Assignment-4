@@ -1,4 +1,15 @@
-"""Cornell Coursework MCP server.
+"""
+Cornell Coursework MCP server.
+
+MCP server structure and decorator usage were adapted from the official
+Model Context Protocol Python SDK documentation and examples:
+
+https://github.com/modelcontextprotocol/python-sdk
+https://modelcontextprotocol.io/
+
+The coursework-management logic, sanitization, rate limiting, and task-storage
+implementation were written specifically for this project.
+"""
 
 import json
 import re
