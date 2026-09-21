@@ -1,0 +1,10 @@
+# Python dependencies for the Cornell Coursework MCP server.
+#
+# Install with:
+#     pip install -r requirements.txt
+#
+# Only one third-party package is required. Everything else the server uses
+# (json, re, time, collections, datetime, pathlib) is in the Python standard
+# library. The [cli] extra provides the "mcp" command used to launch the
+# MCP Inspector during development.
+mcp[cli]>=2.2.0

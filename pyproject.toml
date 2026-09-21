@@ -1,0 +1,15 @@
+[project]
+name = "cornell-coursework-mcp"
+version = "0.1.0"
+description = "A local MCP server for tracking Cornell coursework deadlines."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "mcp[cli]>=2.2.0",
+]
+
+# This project is a single-file MCP server run directly as a script rather than
+# a distributable library, so uv should not try to build it as a package. The
+# previous uv_build backend pointed at a src/ package that no longer exists.
+[tool.uv]
+package = false

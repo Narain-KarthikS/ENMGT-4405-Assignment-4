@@ -1,0 +1,24 @@
+# Virtual environment
+.venv/
+venv/
+
+# Secrets and local environment configuration
+.env
+.env.local
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
+
+# Local task data. This is personal runtime data, not source code, and the
+# server recreates it automatically when it is missing.
+tasks.json
+
+# Editor and tooling
+.vscode/
+.idea/
+.pytest_cache/
