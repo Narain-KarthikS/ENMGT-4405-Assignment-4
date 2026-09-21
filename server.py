@@ -1,29 +1,5 @@
 """Cornell Coursework MCP server.
 
-A small Personal Productivity MCP server for tracking coursework due dates.
-Tasks are stored in a local tasks.json file next to this script.
-
-External sources
-----------------
-The logic in this file was written for this assignment. The following are the
-external references it was built against, rather than code copied from them:
-
-* MCP Python SDK (version 2.2.0) - the MCPServer class and the @mcp.tool() and
-  @mcp.prompt() decorator API used throughout this file follow the SDK's
-  documented usage pattern.
-  https://github.com/modelcontextprotocol/python-sdk
-* Model Context Protocol specification - definitions of tools and prompts.
-  https://modelcontextprotocol.io
-* The ToolError behaviour relied on below (an anticipated failure returns the
-  message to the client, while any other exception is reported only as
-  "Error executing tool <name>") is documented in the installed SDK itself, in
-  mcp/server/mcpserver/exceptions.py.
-
-The sliding-window rate limiter in enforce_rate_limit() is a standard algorithm
-rather than a novel one, but this implementation was written from scratch using
-only collections.deque and time.monotonic().
-"""
-
 import json
 import re
 import time
